@@ -66,3 +66,13 @@ else
     -- 5. Denied
     return {0, 0} -- Denied, 0 Remaining Hits
 end
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2 style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">3.3 Communication Protocol: gRPC</h2><p style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></p><p style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">We will use gRPC for efficient, contract-first communication between the Client and the Service.</p><p style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Service Definition:</b> <code style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">RateLimitService</code></p>
+Method | Request | Response | Description
+-- | -- | -- | --
+Check | RateLimitRequest | RateLimitResponse | Determines if a client's request should be allowed or denied.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
